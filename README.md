@@ -25,7 +25,6 @@ The software is designed for **thermal label printers and sticker printing**, su
 
 ![InstaLabel Screenshot](docs/screenshot.png)
 
-*(Add your screenshot here later)*
 
 ---
 
